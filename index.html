@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">
+        <img src="img/logo.png" alt="" />
+      </a>
+      <i class="bx bx-menu" id="menu-icon"></i>
+  
+
+      <ul class="navbar">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#customers">Customers</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+
+      <div class="header-icon">
+        <a href="cart.html"><i class="bx bx-cart-alt"> </i></a>
+        <i class="bx bx-search" id="search-icon"></i>
+      </div>
+
+      <div class="search-box">
+        <input type="search" name="" id="" placeholder="Search Here..." />
+      </div>
+    </header>
+    <section class="home" id="home">
+      <div class="home-text">
+        <h1>
+          Start your day<br />
+          with Coffee
+        </h1>
+        <p>
+          Nothing kickstarts the day quite like a good cup of coffee. Whether
+          it’s a strong espresso, a creamy latte, or a simple black brew, coffee
+          has a way of waking up both the body and mind. It fuels early morning
+          thoughts, sparks creativity, and makes even the busiest days feel a
+          little more manageable. So, before the emails, the meetings, and the
+          to-do lists, take a moment. Savor the silence, enjoy the flavor, and
+          let coffee work its magic.
+        </p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+      <div class="home-img"><img src="img/main.png" alt="" /></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="img/about.jpg" alt="" />
+      </div>
+
+      <div class="about-text">
+        <h2>☕ Our History - A Global Ritual</h2>
+        <p>
+          The idea of starting the day with coffee dates back centuries. Coffee
+          drinking originated in Ethiopia, where legend says a goat herder named
+          Kaldi discovered its energizing effects after noticing his goats
+          becoming lively after eating coffee berries. By the 15th century,
+          coffee had spread to the Arabian Peninsula, where it became a staple
+          morning beverage.
+        </p>
+        <p>
+          By the 17th century, coffeehouses flourished across Europe, becoming
+          social hubs for intellectual discussions. In the 18th and 19th
+          centuries, coffee gained popularity in America, especially during the
+          Boston Tea Party era, when colonists sought an alternative to tea.
+        </p>
+        <p>
+          Today, coffee is a global morning ritual, enjoyed in countless
+          variations, from espresso in Italy to café au lait in France. It has
+          become more than just a drink—it’s a symbol of productivity, comfort,
+          and culture.
+        </p>
+        <a href="#products" class="btn">View Our Products</a>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="heading">
+        <h2>🔥 Our Popular Products</h2>
+      </div>
+
+      <div class="products-container">
+        <div class="box">
+          <img src="img/p1.png" alt="Americano Pure" />
+          <h3>Americano Pure</h3>
+          <div class="content">
+            <span>$25.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Americano Pure"
+              data-product-price="25.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p2.png" alt="Espresso Roast" />
+          <h3>Espresso Roast</h3>
+          <div class="content">
+            <span>$28.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Espresso Roast"
+              data-product-price="28.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p3.png" alt="French Vanilla" />
+          <h3>French Vanilla</h3>
+          <div class="content">
+            <span>$22.00</span>
+            <button
+              class="addToCart"
+              data-product-name="French Vanilla"
+              data-product-price="22.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p4.png" alt="Latte Blend" />
+          <h3>Latte Blend</h3>
+          <div class="content">
+            <span>$30.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Latte Blend"
+              data-product-price="30.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p5.png" alt="Decaf Colombian" />
+          <h3>Decaf Colombian</h3>
+          <div class="content">
+            <span>$24.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Decaf Colombian"
+              data-product-price="24.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p6.png" alt="Sumatra Dark" />
+          <h3>Sumatra Dark</h3>
+          <div class="content">
+            <span>$29.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Sumatra Dark"
+              data-product-price="29.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p1.png" alt="Breakfast Blend" />
+          <h3>Breakfast Blend</h3>
+          <div class="content">
+            <span>$23.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Breakfast Blend"
+              data-product-price="23.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <img src="img/p2.png" alt="Hazelnut Cream" />
+          <h3>Hazelnut Cream</h3>
+          <div class="content">
+            <span>$26.00</span>
+            <button
+              class="addToCart"
+              data-product-name="Hazelnut Cream"
+              data-product-price="26.00"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="customers" id="customers">
+      <div class="heading">
+        <h2>⭐ Our Customers' Feedback</h2>
+      </div>
+      <div class="customers-container">
+        <div class="box">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star-half"></i>
+          </div>
+          <p>
+            "Absolutely love this coffee! The rich aroma and smooth taste make
+            it the perfect way to start my day. No bitterness, just pure,
+            delicious flavor!"
+          </p>
+          <img src="img/custor.jpg" alt="Customer James Mich" />
+          <h2>James Mich</h2>
+        </div>
+
+        <div class="box">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star-half"></i>
+          </div>
+          <p>
+            "Great coffee with a bold taste! I enjoy the freshness, but I wish
+            there were more decaf options. Still, one of the best I've had!"
+          </p>
+          <img src="img/rev2.jpg" alt="Customer David Luke" />
+          <h2>David Luke</h2>
+        </div>
+        <div class="box">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star-half"></i>
+          </div>
+          <p>
+            "This coffee is amazing! The perfect balance of strength and
+            smoothness. It keeps me energized without any jitters. Highly
+            recommend!"
+          </p>
+          <img src="img/rev3.jpg" alt="Customer Joy Hebrew" />
+          <h2>Joy Hebrew</h2>
+        </div>
+      </div>
+    </section>
+    <section class="footer">
+      <div class="footer-box">
+        <h2>Coffee Shop</h2>
+        <p>
+          A coffee shop is a quiet pause in the day, where time slows and warmth gathers.
+Ideas spark, conversations soften, and solitude feels shared.
+It’s a place where moments brew, not just coffee.
+
+        </p>
+        <div class="social">
+          <a href="#"><i class="bx bxl-twitter"></i></a>
+          <a href="#"><i class="bx bxl-facebook"></i></a>
+          <a href="#"><i class="bx bxl-linkedin"></i></a>
+          <a href="#"><i class="bx bxl-instagram"></i></a>
+          <a href="#"><i class="bx bxl-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h2>Support</h2>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Help & Support</a></li>
+        <li><a href="#">Return Policy</a></li>
+        <li><a href="#">Terms of use</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </div>
+      <div class="footer-box">
+        <h3>View Guides</h3>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog Posts</a></li>
+        <li><a href="#">Our Branches</a></li>
+      </div>
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <div class="contact">
+          <span
+            ><i class="bx bxs-map"></i>Block 2, flat 5 Philruze Jabi Abuja</span
+          >
+          <span><i class="bx bxs-phone"></i>+234 902 757 8470</span>
+          <span><i class="bx bxs-envelope"></i>asukwoanso2018@gmail.com</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="copyright">
+      <p>&#169;Asukwoanso CoffeeWeb All Right Reserved</p>
+    </div>
+
+    <script src="js/main.js"></script> 
+    <script src="js/cart.js"></script>
+  </body>
+</html>
